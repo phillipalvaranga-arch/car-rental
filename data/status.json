@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T23:39:48Z",
+ "checked": "2026-12-10T03:25:33Z",
  "sites": {
   "kayak": {
    "code": 200,
@@ -14,8 +14,8 @@
    "state": "blocked"
   },
   "hotwire": {
-   "code": 200,
-   "state": "up"
+   "code": 429,
+   "state": "blocked"
   },
   "rentalcars": {
    "code": 405,
