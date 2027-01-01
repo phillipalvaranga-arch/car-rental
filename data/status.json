@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T20:02:14Z",
+ "checked": "2027-01-01T20:11:57Z",
  "sites": {
   "kayak": {
    "code": 200,
@@ -18,8 +18,8 @@
    "state": "blocked"
   },
   "rentalcars": {
-   "code": 200,
-   "state": "up"
+   "code": 405,
+   "state": "blocked"
   },
   "costco": {
    "code": 403,
